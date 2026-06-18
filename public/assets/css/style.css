@@ -1,0 +1,57 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* @font-face {
+    font-family: "Myfonts";
+    src: url('../fonts/OFL.txt');
+} */
+
+.saira-<uniquifier> {
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body{
+    background-color:#e9edc9 !important;
+    font-family: "Saira"!important ;
+}
+
+.navbar{
+ background-color: #bac8b1 ;
+}
+.nav-link{
+    margin-left: 20px;
+    border: #e6e6e6 1px solid;
+    border-radius: 30px;
+    color: black !important;
+}
+
+
+.nav-link:hover{
+    background-color: #e6e6e6;
+}
+
+.footer-area{
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+}
+.f-nav-link{
+    padding: 10px;
+    text-decoration: none;
+}
+.f-nav-link:hover{
+    color: black;
+}
+.copy-write {
+    text-align: center;
+}
+
+#btn:hover{
+    background-color:#e6e6e6 ;
+}
